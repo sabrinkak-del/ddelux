@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink-950: #0b0c10;
+  --ink-900: #101216;
+  --ink-800: #161a21;
+  --sand-50: #f7f3ee;
+  --sand-100: #efe7dc;
+  --gold-500: #caa45e;
+  --gold-400: #d6b676;
+  --emerald-600: #0e7c67;
+  --sky-400: #7aa6c2;
+
+  --background: var(--ink-950);
+  --foreground: var(--sand-50);
+  --muted: rgba(239, 231, 220, 0.6);
+  --muted-foreground: rgba(239, 231, 220, 0.7);
+  --card: rgba(255, 255, 255, 0.05);
+  --card-border: rgba(255, 255, 255, 0.1);
+  --gold-border: rgba(214, 182, 118, 0.4);
+  --gold-bg: rgba(214, 182, 118, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(122, 166, 194, 0.25), transparent 60%),
+    radial-gradient(900px 500px at 90% 0%, rgba(202, 164, 94, 0.2), transparent 55%),
+    radial-gradient(800px 500px at 70% 100%, rgba(14, 124, 103, 0.18), transparent 60%),
+    linear-gradient(180deg, #0b0c10 0%, #101216 40%, #0b0c10 100%);
+  color: var(--sand-50);
+  line-height: 1.6;
+}
